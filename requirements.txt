@@ -1,0 +1,14 @@
+streamlit
+pandas
+matplotlib
+seaborn
+plotly
+emoji
+urlextract
+wordcloud
+nltk
+scikit-learn
+networkx
+numpy
+regex
+nrclex
